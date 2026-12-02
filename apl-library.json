@@ -1,0 +1,18 @@
+{
+  "name": "polygon",
+  "version": "1.0.0",
+  "title": "مكتبة polygon للغة APL",
+  "description": "بيانات بوليجون. كلمات عربية للغة APL تلف حزمة polygon.",
+  "entry": "polygon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "polygon-api-client"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "polygon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-polygon"
+}
