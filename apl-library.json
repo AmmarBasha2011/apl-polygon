@@ -1,6 +1,6 @@
 {
   "name": "polygon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة polygon للغة APL",
   "description": "بيانات بوليجون. كلمات عربية للغة APL تلف حزمة polygon.",
   "entry": "polygon_funcs.py",
